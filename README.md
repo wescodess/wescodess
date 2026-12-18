@@ -4,7 +4,7 @@
 
 I build software for people on both sides of a transaction. At CharterXE, I led frontend development for the booking experience travellers use to request a flight and the console operators use to prepare quotes. I also built banking workflows at Blackcopper and worked on the Vue application for WACS.
 
-[Portfolio](https://www.wesleyukadike.dev/) · [Selected projects](https://www.wesleyukadike.dev/projects) · [Get in touch](https://www.wesleyukadike.dev/#footer)
+[Commercial case studies](https://github.com/wescodess/wescodess/blob/main/WORK.md) · [Portfolio](https://www.wesleyukadike.dev/) · [Project gallery](https://www.wesleyukadike.dev/projects) · [Get in touch](https://www.wesleyukadike.dev/#footer)
 
 ## Inside my frontend work
 
