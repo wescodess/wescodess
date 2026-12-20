@@ -31,6 +31,6 @@ For this kind of workflow, one useful test is to ask what happens when a person 
 
 ## Related public code
 
-For a separate example of these interface decisions, see how Cadet2 [distinguishes saving, saved and offline states](https://github.com/wescodess/cadet2/blob/dev/docs/design/system/build-check/client-save-state.png) and [tests moving focus to a field that needs correction](https://github.com/wescodess/cadet2/blob/dev/tests/components/relay/ErrorSummary.spec.ts#L57-L63).
+For a separate example of these interface decisions, see how [Relay UI](https://github.com/wescodess/relay-ui) [distinguishes saving, saved and offline states](https://github.com/wescodess/relay-ui/blob/main/docs/design/system/build-check/client-save-state.png) and [tests moving focus to a field that needs correction](https://github.com/wescodess/relay-ui/blob/main/tests/components/relay/ErrorSummary.spec.ts#L57-L63).
 
 [Project gallery](https://www.wesleyukadike.dev/projects) · [Back to my profile](https://github.com/wescodess)
